@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>اشتباهات بزرگ هوش مصنوعی</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;900&display=swap');
+
+*{
+    box-sizing:border-box;
+    font-family:Vazirmatn, sans-serif;
+}
+
+body{
+    margin:0;
+    background:
+    linear-gradient(135deg,#111827,#312e81);
+    color:white;
+}
+
+header{
+    text-align:center;
+    padding:50px 20px;
+}
+
+header h1{
+    font-size:45px;
+    margin:0;
+}
+
+header p{
+    font-size:20px;
+    opacity:.8;
+}
+
+.search{
+    display:flex;
+    justify-content:center;
+    margin:20px;
+}
+
+input{
+    width:350px;
+    padding:15px;
+    border-radius:30px;
+    border:none;
+    outline:none;
+    font-size:16px;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:20px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#ffffff15;
+    backdrop-filter:blur(10px);
+    border-radius:25px;
+    padding:25px;
+    box-shadow:0 10px 30px #0005;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    background:#ffffff25;
+}
+
+.card h2{
+    color:#facc15;
+}
+
+.tag{
+    display:inline-block;
+    background:#ef4444;
+    padding:6px 12px;
+    border-radius:20px;
+    margin-top:10px;
+}
+
+.stars{
+    color:#fde047;
+    font-size:22px;
+}
+
+button{
+    background:#22c55e;
+    border:none;
+    padding:12px 20px;
+    border-radius:20px;
+    cursor:pointer;
+    font-size:16px;
+    margin-top:15px;
+}
+
+button:hover{
+    background:#16a34a;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    opacity:.7;
+}
+
+.hidden{
+    display:none;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🤖 اشتباهات بزرگ هوش مصنوعی</h1>
+
+<p>
+موزه‌ای از لحظه‌هایی که هوش مصنوعی گفت:
+«صبر کن... من یه ایده بهتر دارم!» 😂
+</p>
+
+<div class="search">
+<input id="search" placeholder="جستجوی اشتباه...">
+</div>
+
+</header>
+
+
+<main class="container" id="cards">
+
+
+<div class="card">
+<h2>🎨 پوستر انگیزشی گمشده</h2>
+
+<p>
+کاربر درخواست کرد:
+<br>
+«یک پوستر انگیزشی بساز»
+</p>
+
+<p>
+هوش مصنوعی:
+<br>
+Creating Image... ⏳
+</p>
+
+<p>
+نتیجه:
+<br>
+یک تصویر که اصلاً تعریف نشده بود 🤣
+</p>
+
+<div class="tag">
+برداشت اشتباه
+</div>
+
+
+</div>
+
+
+
+<div class="card">
+
+<h2>📝 تغییر ناخواسته</h2>
+
+<p>
+کاربر فقط رنگ‌ها و کلمات را خواست تغییر دهد.
+</p>
+
+<p>
+هوش مصنوعی:
+<br>
+«باشه، کل طراحی را دوباره می‌سازم!» 😅
+</p>
+
+<div class="tag">
+ویرایش بیش از حد
+</div>
+
+
+</div>
+
+
+
+<div class="card">
+
+<h2>💬 ور ور بی‌پایان</h2>
+
+<p>
+وقتی انتظار تصویر داری ولی فقط توضیح می‌گیری:
+</p>
+
+<p>
+«با عشق آماده می‌کنم...» 💕
+<br>
+اما خبری از عکس نیست!
+</p>
+
+<div class="tag">
+حرف زیاد
+</div>
+
+
+</div>
+
+
+
+</main>
+
+
+<footer>
+ساخته شده برای ثبت لحظه‌های عجیب دنیای AI 🤖
+</footer>
+
+
+<script>
+
+const search=document.getElementById("search");
+const cards=document.querySelectorAll(".card");
+
+search.addEventListener("input",()=>{
+
+let value=search.value.toLowerCase();
+
+cards.forEach(card=>{
+
+if(card.innerText.toLowerCase().includes(value)){
+card.classList.remove("hidden");
+}
+else{
+card.classList.add("hidden");
+}
+
+});
+
+});
+
+
+
+</script>
+
+
+</body>
+</html>
